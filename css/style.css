@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: black;
+}
+.nav__links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: 40px;
+}
+
+.nav__links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.nav__links a:hover {
+  color: red;
+}
+.category-filter {
+  display: flex;
+  gap: 15px;
+  padding: 15px 40px;
+  background-color: #111;
+  flex-wrap: wrap;
+}
+
+.category-filter button {
+  background: #222;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.category-filter button:hover {
+  background-color: #e50914;
+}
+
+.row__poster{
+    width: 100%;
+    object-fit: contain;
+    height: 150px;
+    margin-right:10px; 
+    transition: transform 450ms;
+}
+.row__posters{
+    display: flex;
+    overflow-x:scroll;
+    overflow: scroll;
+    overflow-y: hidden;
+    padding: 20px;
+}
+.row__poster:hover{
+    transform: scale(1.08);
+
+}
+.row__posters::-webkit-scrollbar{
+    display: none;
+    
+}
+.row{
+    
+    margin-top: 10px;
+    color:white;
+    margin-left: 20px;
+    color: white;
+}
+.banner{
+    background: url(../stranger.webp);
+    height: 558px;
+    color: white;
+    object-fit: contain;
+    background-size: cover;
+}
+.banner__title{
+    font-weight: 50px;
+    padding-bottom: 20px;
+    padding-top: 50px;
+
+}
+.banner__contents{
+    margin-left: 30px;
+    padding-top: 150px;
+    
+    
+}    
+.banner__button{
+    color:white;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    outline: none;
+    cursor: pointer; 
+    border:none;
+    outline: none;
+   padding: 10px 20px;
+   box-sizing: border-box;
+    
+}    
+.para{
+    margin-left: 20px;
+    padding-top: 20px;
+    line-height: 1.4;
+    font-size: small;
+    
+}
+.nav__class{
+    width:100px;
+    object-fit: contain;
+    margin-top: 10px;
+
+}
+.nav{
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    width: 100%;
+   
+}
+.banner__fade{
+    filter: blur(8px);
+    -webkit-filter: blur(8px);
+    height:10px
+   
+}
+.banner__fade{
+    background: linear-gradient(180deg,transparent,rgba(151, 150, 150, 0.3),#333232);
+    height:11.2rem;
+    
+}
+.footer {
+  background-color: #111;
+  color: #ccc;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+.footer-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.footer-links {
+  margin-top: 10px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #e50914;
+}
